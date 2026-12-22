@@ -9,6 +9,8 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: "3.11.9"
+      - key: DATABASE_URL
+        sync: false
       - key: EMAIL_TRANSPORT_MODE
         value: "smtp"
       - key: SMTP_HOST
@@ -20,4 +22,4 @@ services:
       - key: SMTP_PASS
         sync: false
       - key: ALLOWED_ORIGINS
-        value: "https://sarveshgujar.github.io,http://localhost:5173,http://127.0.0.1:5173"
+        value: "https://sahyadri-smart-attendance.vercel.app,https://sarveshgujar.github.io,http://localhost:5173,http://127.0.0.1:5173"
